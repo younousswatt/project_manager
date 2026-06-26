@@ -1,0 +1,392 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FBF3D5;
+    color: #2C2C2A;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+.navbar {
+    background-color: #9CAFAA;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: #2C2C2A;
+}
+
+.logo-accent {
+    color: #D6A99D;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: #2C2C2A;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.navbar nav a:hover {
+    color: #D6A99D;
+}
+
+.contenu {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    width: 100%;
+}
+
+.contenu h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.liste-vide {
+    color: #5F5E5A;
+}
+
+.grille-projets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.carte-projet {
+    background-color: #D6DAC8;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.vignette {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #FBF3D5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+    overflow: hidden;
+}
+
+.vignette i {
+    font-size: 26px;
+    color: #9CAFAA;
+}
+
+.vignette img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.titre-projet {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    margin-bottom: 14px;
+}
+
+.lien-carte {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.lien-retour {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #2C2C2A;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.lien-retour:hover {
+    color: #D6A99D;
+}
+
+.detail-projet {
+    background-color: #D6DAC8;
+    border-radius: 12px;
+    padding: 32px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.vignette-detail {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+}
+
+.vignette-detail i {
+    font-size: 40px;
+}
+
+.detail-projet h1 {
+    margin-bottom: 16px;
+}
+
+.detail-description {
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.detail-bloc {
+    background-color: #FBF3D5;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+.detail-bloc h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #9CAFAA;
+    margin-bottom: 4px;
+}
+
+.actions-carte {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.bloc-taches {
+    text-align: left;
+}
+
+.barre-progression {
+    background-color: #fff;
+    border-radius: 999px;
+    height: 10px;
+    overflow: hidden;
+    margin: 8px 0 6px;
+}
+
+.barre-progression-remplie {
+    background-color: #D6A99D;
+    height: 100%;
+    border-radius: 999px;
+}
+
+.texte-progression {
+    font-size: 12px;
+    color: #5F5E5A;
+    margin-bottom: 12px;
+}
+
+.liste-taches {
+    list-style: none;
+}
+
+.liste-taches li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #FBF3D5;
+    font-size: 14px;
+}
+
+.liste-taches li:last-child {
+    border-bottom: none;
+}
+
+.liste-taches li.tache-terminee span {
+    text-decoration: line-through;
+    color: #5F5E5A;
+}
+
+.case-tache,
+.case-tache-lecture {
+    color: #9CAFAA;
+    font-size: 17px;
+}
+
+.case-tache {
+    text-decoration: none;
+    line-height: 0;
+}
+
+.liste-taches li span {
+    flex: 1;
+}
+
+.supprimer-tache {
+    color: #5F5E5A;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.supprimer-tache:hover {
+    color: #791f1f;
+}
+
+.formulaire-tache {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.formulaire-tache input[type="text"] {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #D6DAC8;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-modifier {
+    background-color: #D6A99D;
+    color: #fff;
+}
+
+.btn-supprimer {
+    background-color: #fff;
+    color: #9CAFAA;
+    border: 1px solid #9CAFAA;
+}
+
+.btn-principal {
+    background-color: #9CAFAA;
+    color: #fff;
+    font-size: 15px;
+    padding: 10px 20px;
+}
+
+.btn-principal:hover {
+    background-color: #D6A99D;
+}
+
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-width: 500px;
+}
+
+.formulaire label {
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.formulaire input[type="text"],
+.formulaire input[type="password"],
+.formulaire textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #D6DAC8;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+}
+
+.formulaire textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.formulaire button {
+    margin-top: 20px;
+    align-self: flex-start;
+}
+
+.ou-separateur {
+    text-align: center;
+    color: #5F5E5A;
+    margin: 16px 0 8px;
+    font-size: 13px;
+}
+
+.choix-icones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 10px;
+}
+
+.icone-option {
+    background-color: #D6DAC8;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.icone-option i {
+    font-size: 20px;
+    color: #9CAFAA;
+}
+
+.icone-option input {
+    margin: 0;
+}
+
+.message-erreur {
+    background-color: #f7c1c1;
+    color: #791f1f;
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.pied-de-page {
+    background-color: #9CAFAA;
+    color: #2C2C2A;
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+}
